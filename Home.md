@@ -43,7 +43,7 @@ We compiled face data across opensource databases which have clear definitions o
 
 ![Average faces for each race](https://github.com/usc-sail/mica-race-from-face/blob/master/average_faces.png)
 
-> **Model architecture**  <a name="model"></a>
+> **Model architecture**  
 
 A simple modified VGG-like architecture was adopted for a 5-class race classification model. The architecture is as shown below.  
-![racenet](https://github.com/usc-sail/mica-race-from-face/blob/master/racenet.png)
+![racenet](https://github.com/usc-sail/mica-race-from-face/blob/master/racenet.png)<a name="model"></a>
