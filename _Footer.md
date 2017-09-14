@@ -1,0 +1,1 @@
+Media Informatics and Content Analysis, Signal Analysis and Interpretation Laboratory, USC
