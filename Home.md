@@ -51,7 +51,7 @@ A simple modified VGG-like architecture was adopted for a 5-class race classific
 
 ## Performance Evaluation  <a name="results"></a>
 
-> - Class-wise system performance is tabulated below:
+> - Class-wise system performance is tabulated below. Overall system performance accuracy was 82.6% for a training setup of mini-batch size 32, trained for 50 epochs.
   
 | **Race**         | african | asianindian | caucasian | eastasian | latino |
 |------------------|---------|-------------|-----------|-----------|--------|
