@@ -28,4 +28,5 @@ We compiled face data across opensource databases which have clear definitions o
 | asian-indian       	| 28132     	| 55473      	|
 | african            	| 22646     	| 44627      	|
 | nativeam-pacificis 	| 580       	| 1069       	|
+|--------------------	|-----------	|------------	|
 | TOTALs             	| 344220    	| 680417     	|
