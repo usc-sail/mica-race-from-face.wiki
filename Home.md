@@ -24,10 +24,11 @@ We compiled face data across opensource databases which have clear definitions o
 |--------------------	|-----------	|------------	|
 | eastasian          	| 14472     	| 28133      	|
 | caucasian          	| 267478    	| 529741     	|
-| latino             	| 10912     	| 21374      	|
+| latino/hispanic             	| 10912     	| 21374      	|
 | asian-indian       	| 28132     	| 55473      	|
 | african/african-american            	| 22646     	| 44627      	|
 | nativeamerican/pacificislander 	| 580       	| 1069       	|
 | **TOTALs**            | **344220**    | **680417**    |
 
 ![Average faces for each race](https://github.com/usc-sail/mica-race-from-face/blob/master/average_faces.png)
+
