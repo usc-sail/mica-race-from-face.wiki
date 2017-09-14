@@ -5,3 +5,26 @@ Prediction race from face for movie data
 We present a framework for estimating race from faces in movie data. Please refer to a detailed survey [“Learning race from face: A survey”, Fu S. et. al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/26353153) for a discussion on studies on recognizing race from faces. The definitions and taxonomy of race from a computer vision perspective are borrowed from this survey.
 
 ----------
+
+
+Data and Labels
+-------------
+
+We compiled face data across opensource databases which have clear definitions of labeling races and are consistent with our nomenclature. Additionally, we annotated race for IMDb identities as described in [Ramakrishna et. al., 2017, ACL](http://sail.usc.edu/publications/files/linguistic-analysis-differences_camera-ready.pdf). Sources which required institutional EULA agreements were excluded due to the processing delays involved.
+
+> **Data preparation**
+
+> - All face images were resized to 100x100 and were converted to grayscale. Since a good number of images in our database were grayscale images, we converted all images to grayscale images. 
+> - Skin color has been shown to be one of the least important factors in race prediction ([See survey](https://www.ncbi.nlm.nih.gov/pubmed/26353153)).
+> - All images were aligned to achieve in-plane rotation to align landmarks of eyes and nose.
+> - Left-right flipping of the images was performed for data augmentation.  
+> - Summary of the face database
+> | race               	| num_faces 	| num_images 	|
+|--------------------	|-----------	|------------	|
+| eastasian          	| 14472     	| 28133      	|
+| caucasian          	| 267478    	| 529741     	|
+| latino/hispanic             	| 10912     	| 21374      	|
+| asianindian       	| 28132     	| 55473      	|
+| african/african-american            	| 22646     	| 44627      	|
+| nativeamerican/pacificislander 	| 580       	| 1069       	|
+| **TOTALs**             	| **344220**    	| **680417**     	|
