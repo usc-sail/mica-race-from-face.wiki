@@ -14,10 +14,12 @@ We compiled face data across opensource databases which have clear definitions o
 
 > **Data preparation**
 
-> - All face images were resized to 100x100 and were converted to grayscale. Since a good number of images in our database were grayscale images, we converted all images to grayscale images. 
-> - Skin color has been shown to be one of the least important factors in race prediction ([See survey](https://www.ncbi.nlm.nih.gov/pubmed/26353153)).
-> - All images were aligned to achieve in-plane rotation to align landmarks of eyes and nose.
-> - Left-right flipping of the images was performed for data augmentation.  
+> - All face images were resized to 100x100 and were converted to grayscale. Since a good number of images in our database were grayscale images, we converted all images to grayscale images  
+> - Skin color has been shown to be one of the least important factors in race prediction ([See survey](https://www.ncbi.nlm.nih.gov/pubmed/26353153))  
+> - All images were aligned to achieve in-plane rotation to align landmarks of eyes and nose  
+> - Left-right flipping of the images was performed for data augmentation  
+> - Test images for evaluation were chosen to have no overlap of the person's identity with the training data as well as to be variable with respect to pose, illumination, background and occlusions
+  
 > - Summary of the face database
 > 
 | race               	| num_faces 	| num_images 	|
