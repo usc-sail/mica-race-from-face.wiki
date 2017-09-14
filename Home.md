@@ -7,7 +7,7 @@ We present a framework for estimating race from faces in movie data. Please refe
 ----------
 
 
-Data and Labels
+Data and model architecture
 -------------
 
 We compiled face data across opensource databases which have clear definitions of labeling races and are consistent with our nomenclature. Additionally, we annotated race for IMDb identities as described in [Ramakrishna et. al., 2017, ACL](http://sail.usc.edu/publications/files/linguistic-analysis-differences_camera-ready.pdf). Sources which required institutional EULA agreements were excluded due to the processing delays involved.
@@ -19,6 +19,7 @@ We compiled face data across opensource databases which have clear definitions o
 > - All images were aligned to achieve in-plane rotation to align landmarks of eyes and nose  
 > - Left-right flipping of the images was performed for data augmentation  
 > - Test images for evaluation were chosen to have no overlap of the person's identity with the training data as well as to be variable with respect to pose, illumination, background and occlusions
+> - Due to lack of data from the nativeamerica/pacificislander class, we only considered the other five classes in our prediction model
   
 > - Summary of the face database
 > 
@@ -34,3 +35,7 @@ We compiled face data across opensource databases which have clear definitions o
 
 ![Average faces for each race](https://github.com/usc-sail/mica-race-from-face/blob/master/average_faces.png)
 
+> **Model architecture**
+
+A simple modified VGG-like architecture was adopted for a 5-class race classification model. The architecture is as shown below.  
+![racenet](https://github.com/usc-sail/mica-race-from-face/blob/master/racenet.png)
