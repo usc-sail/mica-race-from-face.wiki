@@ -19,12 +19,13 @@ We compiled face data across opensource databases which have clear definitions o
 > - All images were aligned to achieve in-plane rotation to align landmarks of eyes and nose.
 > - Left-right flipping of the images was performed for data augmentation.  
 > - Summary of the face database
-> | race               	| num_faces 	| num_images 	|
+> 
+| race               	| num_faces 	| num_images 	|
 |--------------------	|-----------	|------------	|
 | eastasian          	| 14472     	| 28133      	|
 | caucasian          	| 267478    	| 529741     	|
-| latino/hispanic             	| 10912     	| 21374      	|
-| asianindian       	| 28132     	| 55473      	|
-| african/african-american            	| 22646     	| 44627      	|
-| nativeamerican/pacificislander 	| 580       	| 1069       	|
-| **TOTALs**             	| **344220**    	| **680417**     	|
+| latino             	| 10912     	| 21374      	|
+| asian-indian       	| 28132     	| 55473      	|
+| african            	| 22646     	| 44627      	|
+| nativeam-pacificis 	| 580       	| 1069       	|
+| TOTALs             	| 344220    	| 680417     	|
