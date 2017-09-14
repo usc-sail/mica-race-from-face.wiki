@@ -19,7 +19,7 @@ Data and model architecture
 
 We compiled face data across opensource databases which have clear definitions of labeling races and are consistent with our nomenclature. Additionally, we annotated race for IMDb identities as described in [Ramakrishna et. al., 2017, ACL](http://sail.usc.edu/publications/files/linguistic-analysis-differences_camera-ready.pdf). Sources which required institutional EULA agreements were excluded due to the processing delays involved.
 
-> **Data preparation**  <a name="data"></a>
+## Data preparation  <a name="data"></a>
 
 > - All face images were resized to 100x100 and were converted to grayscale. Since a good number of images in our database were grayscale images, we converted all images to grayscale images  
 > - Skin color has been shown to be one of the least important factors in race prediction ([See survey](https://www.ncbi.nlm.nih.gov/pubmed/26353153))  
@@ -49,12 +49,14 @@ A simple modified VGG-like architecture was adopted for a 5-class race classific
 ![racenet](https://github.com/usc-sail/mica-race-from-face/blob/master/racenet.png)  <a name="model"></a>
 
 
-> **Data preparation**  <a name="results"></a>
+## Performance Evaluation  <a name="results"></a>
 
-> - Class-wise system performance is tabulated below:  
+> - Class-wise system performance is tabulated below:
+  
 | **Race**         | african | asianindian | caucasian | eastasian | latino |
 |------------------|---------|-------------|-----------|-----------|--------|
 | **accuracy (%)** | 83.2    | 85.9        | 93.2      | 87.4      | 65.6   |
+
 
 > Confusion matrix  
 > - Note that the model is most confused between latino and caucasian faces which is consistent with previous work as well the structural similarity of the faces between these two races.  
