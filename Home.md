@@ -26,7 +26,6 @@ We compiled face data across opensource databases which have clear definitions o
 | caucasian          	| 267478    	| 529741     	|
 | latino             	| 10912     	| 21374      	|
 | asian-indian       	| 28132     	| 55473      	|
-| african            	| 22646     	| 44627      	|
-| nativeam-pacificis 	| 580       	| 1069       	|
-|--------------------	|-----------	|------------	|
-| TOTALs             	| 344220    	| 680417     	|
+| african/african-american            	| 22646     	| 44627      	|
+| nativeamerican/pacificislander 	| 580       	| 1069       	|
+| **TOTALs**            | **344220**    | **680417**    |
