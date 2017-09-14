@@ -7,10 +7,9 @@ We present a framework for estimating race from faces in movie data. Please refe
 1. [Data preparation](#data)  
 2. [Sample size](#sample) 
 3. [Model architecture](#sample) 
-3. [Results](#results)  
-    i. [Example outputs](#examples)  
-    ii. [System evaluation](#evals)  
-3. [Animation Movie Character Database](#data)  
+4. [Performance evaluation](#results)  
+    i. [Confusion matrix and accuracy](#confmat)  
+    ii. [ROC curves](#roc)  
 
 ----------
 
@@ -47,4 +46,19 @@ We compiled face data across opensource databases which have clear definitions o
 > **Model architecture**  
 
 A simple modified VGG-like architecture was adopted for a 5-class race classification model. The architecture is as shown below.  
-![racenet](https://github.com/usc-sail/mica-race-from-face/blob/master/racenet.png)<a name="model"></a>
+![racenet](https://github.com/usc-sail/mica-race-from-face/blob/master/racenet.png)  <a name="model"></a>
+
+
+> **Data preparation**  <a name="results"></a>
+
+> - Class-wise system performance is tabulated below:  
+| **Race**         | african | asianindian | caucasian | eastasian | latino |
+|------------------|---------|-------------|-----------|-----------|--------|
+| **accuracy (%)** | 83.2    | 85.9        | 93.2      | 87.4      | 65.6   |
+
+> Confusion matrix  
+> - Note that the model is most confused between latino and caucasian faces which is consistent with previous work as well the structural similarity of the faces between these two races.  
+![conf mat](https://github.com/usc-sail/mica-race-from-face/blob/master/race_conf_mat.png)  <a name="confmat"></a>
+
+> - Receiver operating characteristics (ROC) curves for race prediction  
+![roc](https://github.com/usc-sail/mica-race-from-face/blob/master/ROC2.png)  <a name="roc"></a>
