@@ -10,7 +10,7 @@ We present a framework for estimating race from faces in movie data. Please refe
 4. [Performance evaluation](#results)  
     i. [Confusion matrix and accuracy](#confmat)  
     ii. [ROC curves](#roc)  
-
+5. [What is the network learning?](#hood)
 ----------
 
 
@@ -64,3 +64,10 @@ A simple modified VGG-like architecture was adopted for a 5-class race classific
 
 > - Receiver operating characteristics (ROC) curves for race prediction  
 ![roc](https://github.com/usc-sail/mica-race-from-face/blob/master/ROC2.png)  <a name="roc"></a>
+
+## What is the network learning  <a name="hood"></a>
+
+We were inspired by visualizing filter activations in a CNN as [described here](https://blog.keras.io/how-convolutional-neural-networks-see-the-world.html) and extended the concept to identify the input (or distorted input) that minimizes the output loss for each class. In this, we initialize the input with an average face and minimize the categorical cross entropy loss for each class and visualize the changes to the input that achieves this minimization. The resulting modified inputs are shown below.  
+Not surprisingly, the modified inputs resemble the per-class average faces and are quite distinct. The results were similar when the input was initialized by average face from a specific class, rather than across all images.  
+
+![under the hood](https://github.com/usc-sail/mica-race-from-face/blob/master/what_is_the_network_learning.png)
