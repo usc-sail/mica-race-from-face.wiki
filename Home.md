@@ -1,4 +1,4 @@
-Prediction race from face for movie data
+Predicting race from face for movie data
 ===================
 
 
